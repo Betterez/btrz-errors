@@ -1,5 +1,7 @@
 # btrz-errors
 
+This repository is no longer maintained. The published npm package `btrz-errors` remains available for existing consumers.
+
 A library to create a series of common or custom errors
 
 It wraps the `make-error-cause` library and offers some conventions on top of it.
